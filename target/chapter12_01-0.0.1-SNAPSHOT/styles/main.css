@@ -8,8 +8,8 @@
 /* Toàn trang */
 body {
     font-family: 'Segoe UI', Tahoma, sans-serif;
-    background: linear-gradient(135deg, #f0f4f8, #d9e4f5);
-    color: #2c3e50;
+    background: linear-gradient(135deg, #ffe6eb, #f9d3e3);
+    color: #4a2c2c;
     line-height: 1.6;
     padding: 40px;
 }
@@ -28,12 +28,12 @@ header {
 
 header h1 {
     font-size: 2.2rem;
-    color: #34495e;
+    color: #c2185b;
 }
 
 header p {
     margin-top: 10px;
-    color: #555;
+    color: #805161;
     font-size: 1.05rem;
 }
 
@@ -44,11 +44,12 @@ header p {
     margin-bottom: 30px;
     border-radius: 16px;
     box-shadow: 0 6px 15px rgba(0,0,0,0.08);
+    border: 1px solid #f8bbd0;
 }
 
 .card h2 {
     margin-bottom: 15px;
-    color: #2980b9;
+    color: #d81b60;
     font-size: 1.3rem;
 }
 
@@ -62,7 +63,7 @@ form {
 textarea {
     font-family: monospace;
     font-size: 0.95rem;
-    border: 1px solid #ccd;
+    border: 1px solid #f4c2d7;
     border-radius: 10px;
     padding: 14px;
     resize: vertical;
@@ -72,14 +73,14 @@ textarea {
 }
 
 textarea:focus {
-    border-color: #3498db;
-    box-shadow: 0 0 0 3px rgba(52,152,219,0.15);
+    border-color: #ec407a;
+    box-shadow: 0 0 0 3px rgba(236, 64, 122, 0.15);
 }
 
 /* Button */
 button {
     align-self: flex-start;
-    background: #3498db;
+    background: #ec407a;
     color: white;
     font-size: 1rem;
     font-weight: bold;
@@ -91,18 +92,18 @@ button {
 }
 
 button:hover {
-    background: #2c80b4;
+    background: #d81b60;
 }
 
-/* SQL Result hiện đại */
+/* SQL Result */
 .sql-result {
-    background: #ffffff;
+    background: #fff;
     padding: 20px;
     border-radius: 12px;
-    border: 1px solid #e5e7eb;
+    border: 1px solid #f8bbd0;
     font-family: 'Segoe UI', Tahoma, sans-serif;
     font-size: 0.95rem;
-    color: #333;
+    color: #4a2c2c;
     overflow-x: auto;
     max-height: 400px;
     box-shadow: 0 4px 12px rgba(0,0,0,0.05);
@@ -119,7 +120,7 @@ button:hover {
 
 /* Header */
 .sql-result th {
-    background: #3498db;
+    background: #ec407a;
     color: #fff;
     font-weight: bold;
     padding: 10px;
@@ -129,17 +130,17 @@ button:hover {
 /* Dữ liệu */
 .sql-result td {
     padding: 10px;
-    border-bottom: 1px solid #e5e7eb;
+    border-bottom: 1px solid #f3c1d3;
 }
 
 /* Hàng xen kẽ */
 .sql-result tr:nth-child(even) {
-    background: #f9fafb;
+    background: #fff5f8;
 }
 
 /* Hover */
 .sql-result tr:hover {
-    background: #eef6fc;
+    background: #ffe0eb;
 }
 
 /* Scroll đẹp */
@@ -147,22 +148,21 @@ button:hover {
     height: 8px;
 }
 .sql-result::-webkit-scrollbar-track {
-    background: #f1f1f1;
+    background: #fce4ec;
     border-radius: 4px;
 }
 .sql-result::-webkit-scrollbar-thumb {
-    background: #3498db;
+    background: #ec407a;
     border-radius: 4px;
 }
 .sql-result::-webkit-scrollbar-thumb:hover {
-    background: #2980b9;
+    background: #d81b60;
 }
-
 
 /* Footer */
 footer {
     text-align: center;
     margin-top: 20px;
-    color: #666;
+    color: #805161;
     font-size: 0.9rem;
 }

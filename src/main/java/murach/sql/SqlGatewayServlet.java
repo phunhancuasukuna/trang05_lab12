@@ -16,20 +16,22 @@ public class SqlGatewayServlet extends HttpServlet {
         String sqlStatement = request.getParameter("sqlStatement");
         String sqlResult = "";
         try {
-            // load the driver
+          // load the driver
             Class.forName("org.postgresql.Driver");
-            
-            // get a connection
-            String host = System.getenv("DB_HOST");
-            String port = System.getenv("DB_PORT");
-            String dbName = System.getenv("DB_NAME");
-            String username = System.getenv("DB_USER");
-            String password = System.getenv("DB_PASSWORD");
 
-            String dbURL = "jdbc:postgresql://" + host + ":" + port + "/" + dbName
-                         + "?sslmode=require";
-            Connection connection = DriverManager.getConnection(
-                    dbURL, username, password);
+            // Thông tin DB đúng
+            String host = "dpg-d3gvv4b3fgac739cagq0-a.oregon-postgres.render.com";
+            String port = "5432";
+            String dbName = "trang05";
+            String username = "trang05_user";
+            String password = "NXDU4KFbsxoKnonWTtnG1oJJGbWgTUAg";
+
+            // URL JDBC đúng
+            String dbURL = "jdbc:postgresql://" + host + ":" + port + "/" + dbName + "?sslmode=require";
+
+            // Kết nối
+            Connection connection = DriverManager.getConnection(dbURL, username, password);
+
 
             // create a statement
             Statement statement = connection.createStatement();
